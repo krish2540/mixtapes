@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Mixtapes Charou &amp; Mamour</title>
+    <link>https://krish2540.github.io/mixtapes/</link>
+    <language>fr</language>
+    <description>Nos mixtapes, rien que pour nous deux.</description>
+    <itunes:author>Krishen</itunes:author>
+    <itunes:image href="https://krish2540.github.io/mixtapes/cover.jpg"/>
+    <itunes:category text="Music"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Novembre 2026</title>
+      <description>Mixtape de novembre 2026.</description>
+      <enclosure url="https://krish2540.github.io/mixtapes/novembre-2026.mp3" length="72002048" type="audio/mpeg"/>
+      <guid isPermaLink="false">mixtape-novembre-2026</guid>
+      <pubDate>Sun, 13 Dec 2026 16:15:00 +0100</pubDate>
+      <itunes:image href="https://krish2540.github.io/mixtapes/novembre-2026.jpg"/>
+      <itunes:duration>00:30:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
