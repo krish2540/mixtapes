@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Mixtapes Charou &amp; Mamour</title>
     <link>https://krish2540.github.io/mixtapes/</link>
@@ -12,7 +12,20 @@
     <itunes:block>Yes</itunes:block>
     <item>
       <title>Février 2026</title>
-      <description>Avec Sri M : How to introduce the concept of God to children? ; Sri M&#x27;s unique bond with each person ; Movements during Meditation ; Kindness vs Honesty ; What makes the sadhak and the Guru different from one another? ; How do I know if I&#x27;m feeling sleepy or reaching deep meditation?.</description>
+      <description>♪ Pon De Floor — Major Lazer
+🙏 Sri M — How to introduce the concept of God to children?
+♪ Lean On (feat. MØ &amp; DJ Snake) — Major Lazer, MØ, DJ Snake
+🙏 Sri M — Sri M&#x27;s unique bond with each person
+♪ MMMBop — Hanson
+🙏 Sri M — Movements during Meditation
+♪ Waves (Robin Schulz Radio Edit) — Mr. Probz, Robin Schulz
+🙏 Sri M — Kindness vs Honesty
+♪ Shape of You — Ed Sheeran
+🙏 Sri M — What makes the sadhak and the Guru different from one another?
+♪ Cornflake Girl — Tori Amos
+🙏 Sri M — How do I know if I&#x27;m feeling sleepy or reaching deep meditation?
+♪ Zenith — Sababa 5</description>
+      <content:encoded><![CDATA[♪ Pon De Floor — Major Lazer<br>🙏 Sri M — How to introduce the concept of God to children?<br>♪ Lean On (feat. MØ & DJ Snake) — Major Lazer, MØ, DJ Snake<br>🙏 Sri M — Sri M's unique bond with each person<br>♪ MMMBop — Hanson<br>🙏 Sri M — Movements during Meditation<br>♪ Waves (Robin Schulz Radio Edit) — Mr. Probz, Robin Schulz<br>🙏 Sri M — Kindness vs Honesty<br>♪ Shape of You — Ed Sheeran<br>🙏 Sri M — What makes the sadhak and the Guru different from one another?<br>♪ Cornflake Girl — Tori Amos<br>🙏 Sri M — How do I know if I'm feeling sleepy or reaching deep meditation?<br>♪ Zenith — Sababa 5]]></content:encoded>
       <enclosure url="https://krish2540.github.io/mixtapes/fevrier-2026.mp3" length="47189801" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-fevrier-2026</guid>
       <pubDate>Sun, 13 Dec 2026 21:05:00 +0100</pubDate>
@@ -22,7 +35,12 @@
     </item>
     <item>
       <title>Juillet 2027</title>
-      <description>Avec Sri M : Why is spirituality so difficult to practice? ; What happens when you change the breathing through the Nadis?.</description>
+      <description>♪ Ease Yourself and Glide — Parsley Sound
+🙏 Sri M — Why is spirituality so difficult to practice?
+♪ Thawing Dawn — A. Savage
+🙏 Sri M — What happens when you change the breathing through the Nadis?
+♪ Captain was a Cow — Hana Stretton</description>
+      <content:encoded><![CDATA[♪ Ease Yourself and Glide — Parsley Sound<br>🙏 Sri M — Why is spirituality so difficult to practice?<br>♪ Thawing Dawn — A. Savage<br>🙏 Sri M — What happens when you change the breathing through the Nadis?<br>♪ Captain was a Cow — Hana Stretton]]></content:encoded>
       <enclosure url="https://krish2540.github.io/mixtapes/juillet-2027.mp3" length="17076872" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-juillet-2027</guid>
       <pubDate>Sun, 13 Dec 2026 19:05:00 +0100</pubDate>
@@ -32,7 +50,22 @@
     </item>
     <item>
       <title>Mars 2026</title>
-      <description>Avec Sri M : Course recommendation for a beginner ; What is the difference between Equanimity &amp; Insensitivity? ; Mind &amp; the Universe ; Dependence on the Guru is an obstacle ; Is the sushumna nadi actually present? ; Chakras.</description>
+      <description>♪ Le petit âne gris — Hugues Aufray
+🙏 Sri M — Course recommendation for a beginner
+♪ La montagne — Jean Ferrat
+🙏 Sri M — What is the difference between Equanimity &amp; Insensitivity?
+♪ Mon amant de Saint-Jean — Lucienne Delyle
+🙏 Sri M — Mind &amp; the Universe (Raman Research Institute)
+♪ C&#x27;est beau la vie — Jean Ferrat
+♪ S.O.S. d&#x27;un terrien en détresse — Daniel Balavoine, Starmania
+🙏 Sri M — Dependence on the Guru is an obstacle
+♪ Too Lost In You — Sugababes
+🙏 Sri M — Is the sushumna nadi actually present?
+♪ Wherever You Will Go — The Calling
+🙏 Sri M — Chakras — Anahata, the Heart Chakra
+♪ It&#x27;s Alright — East 17
+♪ Diamond Heart — Marissa Nadler</description>
+      <content:encoded><![CDATA[♪ Le petit âne gris — Hugues Aufray<br>🙏 Sri M — Course recommendation for a beginner<br>♪ La montagne — Jean Ferrat<br>🙏 Sri M — What is the difference between Equanimity & Insensitivity?<br>♪ Mon amant de Saint-Jean — Lucienne Delyle<br>🙏 Sri M — Mind & the Universe (Raman Research Institute)<br>♪ C'est beau la vie — Jean Ferrat<br>♪ S.O.S. d'un terrien en détresse — Daniel Balavoine, Starmania<br>🙏 Sri M — Dependence on the Guru is an obstacle<br>♪ Too Lost In You — Sugababes<br>🙏 Sri M — Is the sushumna nadi actually present?<br>♪ Wherever You Will Go — The Calling<br>🙏 Sri M — Chakras — Anahata, the Heart Chakra<br>♪ It's Alright — East 17<br>♪ Diamond Heart — Marissa Nadler]]></content:encoded>
       <enclosure url="https://krish2540.github.io/mixtapes/mars-2026.mp3" length="50574730" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-mars-2026</guid>
       <pubDate>Sun, 13 Dec 2026 18:55:00 +0100</pubDate>
@@ -42,7 +75,22 @@
     </item>
     <item>
       <title>Octobre 2027</title>
-      <description>Playlist Oct 2027 entrecoupée de paroles de Sri M : To Find The Truth, Start With &quot;I Don&#x27;t Know&quot; ; Key to a healthy relationship ; Grace is always flowing! ; When Solitude turns into Loneliness ; Expect nothing from others ; Drink The Inner Bliss.</description>
+      <description>♪ Ease Yourself and Glide — Parsley Sound
+🙏 Sri M — To Find The Truth, Start With &quot;I Don&#x27;t Know&quot;
+♪ Soft Stars, Hard Thunder — Dream Sitch, Michael Nau, Floating Action
+♪ Homage To A Friendship — The Zenmenn, John Moods
+🙏 Sri M — Key to a healthy relationship
+♪ Sails Across the Sea — Boz Metzdorf
+🙏 Sri M — Grace is always flowing!
+♪ The Reason — Discovery Zone, John Moods
+♪ Five Day Morning — The Clientele
+🙏 Sri M — When Solitude turns into Loneliness
+♪ A Message to Pretty — The Rising Storm
+🙏 Sri M — Expect nothing from others
+♪ Fall Apart — Discovery Zone
+🙏 Sri M — Drink The Inner Bliss
+♪ Anyone — John Moods</description>
+      <content:encoded><![CDATA[♪ Ease Yourself and Glide — Parsley Sound<br>🙏 Sri M — To Find The Truth, Start With "I Don't Know"<br>♪ Soft Stars, Hard Thunder — Dream Sitch, Michael Nau, Floating Action<br>♪ Homage To A Friendship — The Zenmenn, John Moods<br>🙏 Sri M — Key to a healthy relationship<br>♪ Sails Across the Sea — Boz Metzdorf<br>🙏 Sri M — Grace is always flowing!<br>♪ The Reason — Discovery Zone, John Moods<br>♪ Five Day Morning — The Clientele<br>🙏 Sri M — When Solitude turns into Loneliness<br>♪ A Message to Pretty — The Rising Storm<br>🙏 Sri M — Expect nothing from others<br>♪ Fall Apart — Discovery Zone<br>🙏 Sri M — Drink The Inner Bliss<br>♪ Anyone — John Moods]]></content:encoded>
       <enclosure url="https://krish2540.github.io/mixtapes/octobre-2027.mp3" length="84472162" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-octobre-2027</guid>
       <pubDate>Sun, 13 Dec 2026 17:40:00 +0100</pubDate>
@@ -53,6 +101,7 @@
     <item>
       <title>Novembre 2026</title>
       <description>Mixtape de novembre 2026.</description>
+      <content:encoded><![CDATA[Mixtape de novembre 2026.]]></content:encoded>
       <enclosure url="https://krish2540.github.io/mixtapes/novembre-2026.mp3" length="72002048" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-novembre-2026</guid>
       <pubDate>Sun, 13 Dec 2026 16:15:00 +0100</pubDate>
