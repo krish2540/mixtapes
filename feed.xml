@@ -6,7 +6,8 @@
     <language>fr</language>
     <description>Nos mixtapes, rien que pour nous deux.</description>
     <itunes:author>Krishen</itunes:author>
-    <itunes:image href="https://krish2540.github.io/mixtapes/cover.jpg"/>
+    <itunes:image href="https://krish2540.github.io/mixtapes/cover-v2.jpg"/>
+    <image><url>https://krish2540.github.io/mixtapes/cover-v2.jpg</url><title>Mixtapes Charou &amp; Mamour</title><link>https://krish2540.github.io/mixtapes/</link></image>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
@@ -29,7 +30,7 @@
       <enclosure url="https://krish2540.github.io/mixtapes/fevrier-2026.mp3" length="47189801" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-fevrier-2026</guid>
       <pubDate>Sun, 13 Dec 2026 21:05:00 +0100</pubDate>
-      <itunes:image href="https://krish2540.github.io/mixtapes/fevrier-2026.jpg"/>
+      <itunes:image href="https://krish2540.github.io/mixtapes/fevrier-2026.jpg?v=2"/>
       <itunes:duration>00:39:19</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -44,7 +45,7 @@
       <enclosure url="https://krish2540.github.io/mixtapes/juillet-2027.mp3" length="17076872" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-juillet-2027</guid>
       <pubDate>Sun, 13 Dec 2026 19:05:00 +0100</pubDate>
-      <itunes:image href="https://krish2540.github.io/mixtapes/juillet-2027.jpg"/>
+      <itunes:image href="https://krish2540.github.io/mixtapes/juillet-2027.jpg?v=2"/>
       <itunes:duration>00:14:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -69,7 +70,7 @@
       <enclosure url="https://krish2540.github.io/mixtapes/mars-2026.mp3" length="50574730" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-mars-2026</guid>
       <pubDate>Sun, 13 Dec 2026 18:55:00 +0100</pubDate>
-      <itunes:image href="https://krish2540.github.io/mixtapes/mars-2026.jpg"/>
+      <itunes:image href="https://krish2540.github.io/mixtapes/mars-2026.jpg?v=2"/>
       <itunes:duration>00:42:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -94,7 +95,7 @@
       <enclosure url="https://krish2540.github.io/mixtapes/octobre-2027.mp3" length="84472162" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-octobre-2027</guid>
       <pubDate>Sun, 13 Dec 2026 17:40:00 +0100</pubDate>
-      <itunes:image href="https://krish2540.github.io/mixtapes/octobre-2027.jpg"/>
+      <itunes:image href="https://krish2540.github.io/mixtapes/octobre-2027.jpg?v=2"/>
       <itunes:duration>00:44:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
@@ -105,7 +106,7 @@
       <enclosure url="https://krish2540.github.io/mixtapes/novembre-2026.mp3" length="72002048" type="audio/mpeg"/>
       <guid isPermaLink="false">mixtape-novembre-2026</guid>
       <pubDate>Sun, 13 Dec 2026 16:15:00 +0100</pubDate>
-      <itunes:image href="https://krish2540.github.io/mixtapes/novembre-2026.jpg"/>
+      <itunes:image href="https://krish2540.github.io/mixtapes/novembre-2026.jpg?v=2"/>
       <itunes:duration>00:30:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
