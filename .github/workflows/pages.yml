@@ -26,6 +26,7 @@ jobs:
           cp *.gif _site/ 2>/dev/null || true
           for first in *.mp3.part00; do
             [ -e "$first" ] || continue
+            case "$first" in fevrier-2025.*) continue;; esac
             name="${first%.part00}"
             cat "$name".part* > "_site/$name"
           done
