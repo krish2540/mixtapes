@@ -4,13 +4,38 @@
     <title>Mixtapes Charou &amp; Mamour</title>
     <link>https://krish2540.github.io/mixtapes/</link>
     <language>fr</language>
-    <description>Nos mixtapes, rien que pour nous deux.</description>
+    <description>The mixtapes of our lives</description>
     <itunes:author>Krishen</itunes:author>
     <itunes:image href="https://krish2540.github.io/mixtapes/cover-v2.jpg"/>
     <image><url>https://krish2540.github.io/mixtapes/cover-v2.jpg</url><title>Mixtapes Charou &amp; Mamour</title><link>https://krish2540.github.io/mixtapes/</link></image>
     <itunes:category text="Music"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Décembre 2022</title>
+      <description>♪ Sweet Tides — Thievery Corporation
+🙏 Sri M — Pleasant and Unpleasant thoughts
+♪ Hold Onto Something — Chris Staples
+🙏 Sri M — What is Shruti?
+♪ Fill Your Brains — Harrison Brome
+🙏 Sri M — Grace is always there
+♪ Getting Gone — Mutual Benefit
+♪ I Root — Michael Nau
+🙏 Sri M — Importance of Srimad Bhagavatam
+♪ Saw a Light — Bonny Doon
+🙏 Sri M — Teachings from a Hoopoe bird
+♪ Full Color Dream — Chris Staples
+🙏 Sri M — How To Pray?
+♪ Amsterdam — Gregory Alan Isakov
+♪ San Luis — Gregory Alan Isakov</description>
+      <content:encoded><![CDATA[♪ Sweet Tides — Thievery Corporation<br>🙏 Sri M — Pleasant and Unpleasant thoughts<br>♪ Hold Onto Something — Chris Staples<br>🙏 Sri M — What is Shruti?<br>♪ Fill Your Brains — Harrison Brome<br>🙏 Sri M — Grace is always there<br>♪ Getting Gone — Mutual Benefit<br>♪ I Root — Michael Nau<br>🙏 Sri M — Importance of Srimad Bhagavatam<br>♪ Saw a Light — Bonny Doon<br>🙏 Sri M — Teachings from a Hoopoe bird<br>♪ Full Color Dream — Chris Staples<br>🙏 Sri M — How To Pray?<br>♪ Amsterdam — Gregory Alan Isakov<br>♪ San Luis — Gregory Alan Isakov]]></content:encoded>
+      <enclosure url="https://krish2540.github.io/mixtapes-2/decembre-2022.mp3" length="55834244" type="audio/mpeg"/>
+      <guid isPermaLink="false">mixtape-decembre-2022</guid>
+      <pubDate>Mon, 14 Dec 2026 19:40:00 +0100</pubDate>
+      <itunes:image href="https://krish2540.github.io/mixtapes-2/decembre-2022.jpg?v=2"/>
+      <itunes:duration>00:46:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Janvier 2023</title>
       <description>♪ Heartbreaker — Dionne Warwick
