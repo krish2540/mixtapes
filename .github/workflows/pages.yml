@@ -23,6 +23,7 @@ jobs:
           mkdir _site
           cp *.jpg feed.xml _site/
           cp *.html _site/ 2>/dev/null || true
+          cp *.gif _site/ 2>/dev/null || true
           for first in *.mp3.part00; do
             [ -e "$first" ] || continue
             name="${first%.part00}"
