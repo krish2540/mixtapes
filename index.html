@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mixtapes Charou &amp; Mamour</title>
+<link rel="icon" href="padhuka.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#14061f; --card:#221034; --ink:#fff6e6; --gold:#ffd25a; --pink:#ff5fb0; --teal:#3ee0c8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:'VT323', monospace; font-size:21px; line-height:1.3;
+         background-image: radial-gradient(circle at 50% 0%, #4a1470 0%, transparent 60%); }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 60px; }
+  .hero { width:100%; aspect-ratio:1; image-rendering:pixelated; border:4px solid var(--gold);
+          box-shadow: 0 0 0 4px #000, 0 0 40px #ff5fb088; display:block; }
+  h1 { font-family:'Silkscreen', monospace; font-size:clamp(22px,6vw,34px); text-align:center; margin:22px 0 4px;
+       color:var(--gold); text-shadow: 3px 3px 0 var(--pink); }
+  .sub { text-align:center; color:var(--teal); margin:0 0 22px; }
+  .sub-box { background:var(--card); border:3px solid var(--teal); padding:12px 14px; margin-bottom:26px; }
+  .sub-box code { word-break:break-all; color:var(--gold); }
+  button { font-family:'Silkscreen', monospace; font-size:14px; background:var(--pink); color:#fff; border:0; padding:8px 12px;
+           box-shadow:3px 3px 0 #000; cursor:pointer; margin-top:8px; }
+  .ep { display:grid; grid-template-columns: 84px 1fr; gap:12px; background:var(--card); border:3px solid #3a1d55;
+        padding:10px; margin-bottom:14px; }
+  .ep img { width:84px; height:84px; image-rendering:pixelated; border:2px solid #000; }
+  .ep h2 { font-family:'Silkscreen', monospace; font-size:16px; margin:0 0 4px; color:var(--gold); }
+  .ep .meta { color:#c9b6e0; font-size:18px; }
+  .ep audio { width:100%; margin-top:6px; height:34px; }
+  details { grid-column: 1 / -1; }
+  summary { cursor:pointer; color:var(--teal); }
+  pre { white-space:pre-wrap; font-family:inherit; margin:6px 0 0; font-size:19px; }
+  .empty { text-align:center; color:#c9b6e0; }
+</style>
+</head>
+<body>
+<main>
+  <img class="hero" src="padhuka.jpg" alt="Padukas sur un lotus blanc, pixel art psychédélique">
+  <h1>Mixtapes Charou &amp; Mamour</h1>
+  <p class="sub">Nos mixtapes, rien que pour nous deux.</p>
+
+  <div class="sub-box">
+    Pour écouter dans l'app Podcasts : Bibliothèque › ••• › <b>Suivre une émission par URL</b>, puis colle :<br>
+    <code id="feed">https://krish2540.github.io/mixtapes/feed.xml</code><br>
+    <button id="copy">Copier le lien</button>
+  </div>
+
+  <div id="list"><p class="empty">Chargement…</p></div>
+</main>
+<script>
+  document.getElementById('copy').onclick = async (e) => {
+    try { await navigator.clipboard.writeText(document.getElementById('feed').textContent); e.target.textContent = 'Copié ✓'; }
+    catch { e.target.textContent = 'Copie impossible'; }
+  };
+  const fmt = s => { const p = s.split(':').map(Number); s = p.reduce((a,b)=>a*60+b,0); const m = Math.round(s/60); return m >= 60 ? Math.floor(m/60)+' h '+String(m%60).padStart(2,'0') : m+' min'; };
+  fetch('feed.xml', {cache:'no-store'}).then(r => r.text()).then(txt => {
+    const xml = new DOMParser().parseFromString(txt, 'application/xml');
+    const items = [...xml.querySelectorAll('item')];
+    const list = document.getElementById('list');
+    list.innerHTML = '';
+    if (!items.length) { list.innerHTML = '<p class="empty">Aucun épisode pour l\'instant.</p>'; return; }
+    for (const it of items) {
+      const get = (sel) => it.getElementsByTagName(sel)[0];
+      const title = get('title')?.textContent || '';
+      const url = get('enclosure')?.getAttribute('url') || '';
+      const img = (get('itunes:image')?.getAttribute('href')) || 'padhuka.jpg';
+      const dur = get('itunes:duration')?.textContent || '';
+      const desc = (get('content:encoded')?.textContent || get('description')?.textContent || '')
+                    .replace(/<br\s*\/?>/gi, '\n').replace(/<[^>]+>/g, '').trim();
+      const el = document.createElement('div');
+      el.className = 'ep';
+      el.innerHTML = `<img alt="" loading="lazy"><div><h2></h2><div class="meta"></div><audio controls preload="none"></audio></div>
+                      <details><summary>Titres</summary><pre></pre></details>`;
+      el.querySelector('img').src = img;
+      el.querySelector('h2').textContent = title;
+      el.querySelector('.meta').textContent = dur ? fmt(dur) : '';
+      el.querySelector('audio').src = url;
+      el.querySelector('pre').textContent = desc;
+      list.appendChild(el);
+    }
+  }).catch(() => { document.getElementById('list').innerHTML = '<p class="empty">Impossible de charger les épisodes.</p>'; });
+</script>
+</body>
+</html>
